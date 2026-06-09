@@ -1,0 +1,16 @@
+step 1 action: opened Google Flights landing page
+step 2 action: round-trip combobox match count = 1
+step 3 action: selected origin Seattle-Tacoma International Airport (SEA)
+step 4 action: origin combobox text = ''
+step 5 action: selected destination John F. Kennedy International Airport (JFK)
+step 6 action: destination combobox text = ''
+step 7 action: clicked Departure date Saturday August 15 2026
+step 8 action: clicked Return date Thursday August 20 2026
+step 9 action: clicked Done on date picker
+step 10 action: Departure textbox value = 'Sat, Aug 15', Return textbox value = 'Thu, Aug 20'
+step 11 action: using submit button labelled 'Search'
+step 12 action: results URL = https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI2LTA4LTE1agcIARIDU0VBcgcIARIDSkZLGh4SCjIwMjYtMDgtMjBqBwgBEgNKRktyBwgBEgNTRUFAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD
+step 13 action: results body head = Skip to main content | Accessibility feedback | Travel | Explore | Flights | Hotels | Vacation rentals | Change appearance | Sign in | Loading results | Flight search | Round trip | 1 | Economy (include Basic) | Seattle SEA | New York JFK | Filters | All filters | Stops | Airlines | Bags | Price | Times | Emissions | Connecting airports | Duration | Search results | 11 results returned. | Best | Cheapest | from $421 | Top departing flights | Ranked based on price and conveniencePrices include required taxes + fees for 1 adult. Optional charges and bag fees may apply. Passenger assistance info. | Sorted by top flights | 7:00 AM – 3:29 PM | Alaska | 5 hr 29 min | SEA–JFK | Nonstop | 278 kg CO2e | -22% emissions | 1 | 0 | $501 | round trip | 10:19 PM – 6:39 AM+1 | JetBlue | 5 hr 20 min | SEA–JFK | Nonstop | 323 kg CO2e | -10% emissions | 1 | 0 | $502 | round trip | 7:15 AM – 3:49 PM | Delta | 5 hr 34 min | SEA–JFK | Nonstop | 247 kg CO2e | -31% emissions | 1 | 0 | $617 | round trip | Price insights | Prices are currently high | View price history | Track prices | Track prices from Seattle to New York departing 2026-08-15 and returning 2026-08-20 | Aug 15 – 20 | Track prices from Seattle to New York - Any dates | Any dates | Travel Aug 13 – 19 for $287 | Change dates | Date grid | Price graph | Other departing flights | 7:26 AM – 10:56 PM | Ala
+step 14 action: top result snippet = 7:00 AM – 3:29 PM | Alaska | 5 hr 29 min | SEA–JFK | Nonstop | 278 kg CO2e | -22% emissions | 1 | 0 | $501 | round trip
+
+FINAL_RESPONSE: top Best result = '7:00 AM\xa0–\xa03:29 PM | Alaska | 5 hr 29 min | SEA–JFK | Nonstop | 278 kg CO2e | -22% emissions | 1 | 0 | $501 | round trip'; parsed price = $501
