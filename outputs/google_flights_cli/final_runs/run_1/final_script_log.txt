@@ -1,0 +1,15 @@
+step 0 action: params: origin=LAX destination=SFO depart=2027-04-18 return=2027-04-25
+step 1 action: opened Google Flights landing page
+step 2 action: round-trip combobox match count = 1
+step 3 action: selected origin airport matching (...LAX)
+step 4 action: selected destination airport matching (...SFO)
+step 5 action: clicked Departure date 2027-04-18
+step 6 action: clicked Return date 2027-04-25
+step 7 action: clicked Done on date picker
+step 8 action: Departure textbox = 'Sun, Apr 18', Return textbox = 'Sun, Apr 25'
+step 9 action: using submit button labelled 'Search'
+step 10 action: results URL = https://www.google.com/travel/flights/search?tfs=CBwQAhoeEgoyMDI3LTA0LTE4agcIARIDTEFYcgcIARIDU0ZPGh4SCjIwMjctMDQtMjVqBwgBEgNTRk9yBwgBEgNMQVhAAUgBcAGCAQsI____________AZgBAQ&hl=en&curr=USD
+step 11 action: results body head = Skip to main content | Accessibility feedback | Travel | Explore | Flights | Hotels | Vacation rentals | Change appearance | Sign in | Loading results | Flight search | Round trip | 1 | Economy (include Basic) | Los Angeles LAX | San Francisco SFO | Filters | All filters | Stops | Airlines | Bags | Price | Times | Emissions | Connecting airports | Duration | Search results | 31 results returned. | Best | Cheapest | from $227 | Top departing flights | Ranked based on price and conveniencePrices include required taxes + fees for 1 adult. Optional charges and bag fees may apply. Passenger assistance info. | Sorted by top flights | 7:00 AM – 8:25 AM | Delta | 1 hr 25 min | LAX–SFO | Nonstop | 72 kg CO2e | -20% emissions | 1 | 0 | $227 | round trip | 7:15 AM – 8:48 AM | United | 1 hr 33 min | LAX–SFO | Nonstop | 69 kg CO2e | -23% emissions | 0 | 0 | $227 | round trip | 11:00 AM – 12:27 PM | Alaska | 1 hr 27 min | LAX–SFO | Nonstop | 67 kg CO2e | -26% emissions | 1 | 0 | $227 | round trip | Price insights | The cheapest time to book is usually later, Dec 22–Mar 22 | Prices are currently high | View price history | Track prices | Track prices from Los Angeles to San Francisco departing 2027-04-18 and returning 2027-04-25 | Apr 18 – 25, 2027 | Track prices from Los Angeles to San Francisco - Any dates | Any dates | Travel Apr 20 – 27, 2027 for $147 | Change dates | Date grid | Price graph | Other departing flights | 7:30 AM – 9:00 AM | Alaska | 1 hr 30 min | LAX–SFO | Nonstop | 67 kg CO2e | -26% emissions | 1 | 0 | $227 | round trip | 5:30 PM – 6:54 PM | Alaska | 1 hr 24 min | LAX–SFO | Nonstop | 67 kg CO2e | -26% emissions | 1 | 0 | $227 | round trip | 1:29 PM – 2:55 PM | Alaska | 1 hr 26
+step 12 action: top result snippet = 7:00 AM – 8:25 AM | Delta | 1 hr 25 min | LAX–SFO | Nonstop | 72 kg CO2e | -20% emissions | 1 | 0 | $227 | round trip
+
+FINAL_RESPONSE: route=LAX->SFO depart=2027-04-18 return=2027-04-25; top Best result='7:00 AM\xa0–\xa08:25 AM | Delta | 1 hr 25 min | LAX–SFO | Nonstop | 72 kg CO2e | -20% emissions | 1 | 0 | $227 | round trip'; parsed price=$227
